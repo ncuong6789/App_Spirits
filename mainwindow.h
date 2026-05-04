@@ -23,7 +23,7 @@ private slots:
 
 private:
     Ui::MainWindow *ui;
-    bool doorOpen;             // thêm dòng này
+    bool doorOpen[4]; // Each door has its own state
 };
 
 #endif
